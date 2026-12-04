@@ -1,0 +1,331 @@
+2026-12-04 09:33:40 | INFO | Application starting.
+2026-12-04 09:33:40 | INFO | Project directories verified.
+2026-12-04 09:33:42 | INFO | Website downloaded successfully.
+2026-12-04 09:33:42 | INFO | HTTP status: 200
+2026-12-04 09:33:42 | INFO | Downloaded bytes: 2326188
+2026-12-04 09:33:42 | INFO | Final URL: https://en.wikipedia.org/wiki/Artificial_intelligence
+2026-12-04 09:33:42 | INFO | Raw HTML saved: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\data\raw\website_raw.html
+2026-12-04 09:33:45 | INFO | HTML parsing completed.
+2026-12-04 09:33:45 | INFO | Unwanted elements removed.
+2026-12-04 09:33:46 | INFO | Markdown conversion completed.
+2026-12-04 09:33:46 | INFO | Markdown characters: 123862
+2026-12-04 09:33:46 | INFO | Markdown saved: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\data\processed\website_content.md
+2026-12-04 09:33:46 | INFO | Markdown sections created: 68
+2026-12-04 09:33:46 | INFO | Document chunks created: 150
+2026-12-04 09:33:46 | INFO | Prepared documents: 150
+2026-12-04 09:34:17 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 09:34:17 | INFO | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-04 09:34:18 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 09:34:19 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 09:34:19 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 09:34:19 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-04 09:34:19 | INFO | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2
+2026-12-04 09:34:19 | INFO | Embedding dimensions: 384
+2026-12-04 09:34:20 | INFO | ChromaDB initialized.
+2026-12-04 09:34:20 | INFO | Database path: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\chroma_db
+2026-12-04 09:34:20 | INFO | Collection: web_rag_knowledge
+2026-12-04 09:34:20 | INFO | Existing source records: 122
+2026-12-04 09:34:20 | INFO | New records: 150
+2026-12-04 09:34:20 | INFO | Stale records: 122
+2026-12-04 09:34:31 | INFO | New documents inserted successfully.
+2026-12-04 09:34:32 | INFO | Stale records removed successfully.
+2026-12-04 09:34:32 | INFO | Synchronization completed.
+2026-12-04 09:34:32 | INFO | Final source record count: 150
+2026-12-04 09:36:03 | INFO | Top relevance score: 0.7103
+2026-12-04 09:36:03 | INFO | MMR documents retrieved: 5
+2026-12-04 09:36:03 | INFO | Context characters: 4747
+2026-12-04 09:36:03 | INFO | Citation sources: 5
+2026-12-04 09:36:15 | INFO | LLM initialized: groq/openai/gpt-oss-120b
+2026-12-04 09:36:15 | INFO | CrewAI agent created.
+2026-12-04 09:36:16 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 09:36:19 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 09:36:19 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:36:19 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:36:19 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:36:21 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 09:36:21 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:36:25 | INFO | Exported 4 spans to Wharf for execution b249bf33-574a-4c29-9ae6-34a741bf84aa
+2026-12-04 09:36:25 | INFO | Application completed successfully.
+2026-12-04 09:36:25 | INFO | Execution time: 165.05 seconds
+2026-12-04 09:56:17 | INFO | Application starting.
+2026-12-04 09:56:17 | INFO | Project directories verified.
+2026-12-04 09:56:20 | INFO | Website downloaded successfully.
+2026-12-04 09:56:20 | INFO | HTTP status: 200
+2026-12-04 09:56:20 | INFO | Downloaded bytes: 2326188
+2026-12-04 09:56:20 | INFO | Final URL: https://en.wikipedia.org/wiki/Artificial_intelligence
+2026-12-04 09:56:20 | INFO | Raw HTML saved: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\data\raw\website_raw.html
+2026-12-04 09:56:25 | INFO | HTML parsing completed.
+2026-12-04 09:56:25 | INFO | Unwanted elements removed.
+2026-12-04 09:56:25 | INFO | Markdown conversion completed.
+2026-12-04 09:56:25 | INFO | Markdown characters: 123862
+2026-12-04 09:56:25 | INFO | Markdown saved: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\data\processed\website_content.md
+2026-12-04 09:56:25 | INFO | Markdown sections created: 68
+2026-12-04 09:56:25 | INFO | Document chunks created: 150
+2026-12-04 09:56:25 | INFO | Prepared documents: 150
+2026-12-04 09:57:12 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 09:57:12 | INFO | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-04 09:57:14 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 09:57:14 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 09:57:15 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 09:57:15 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-04 09:57:15 | INFO | Embedding model loaded: sentence-transformers/all-MiniLM-L6-v2
+2026-12-04 09:57:15 | INFO | Embedding dimensions: 384
+2026-12-04 09:57:15 | INFO | ChromaDB initialized.
+2026-12-04 09:57:15 | INFO | Database path: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\chroma_db
+2026-12-04 09:57:15 | INFO | Collection: web_rag_knowledge
+2026-12-04 09:57:16 | INFO | Existing source records: 150
+2026-12-04 09:57:16 | INFO | New records: 0
+2026-12-04 09:57:16 | INFO | Stale records: 0
+2026-12-04 09:57:16 | INFO | No new documents required.
+2026-12-04 09:57:16 | INFO | Synchronization completed.
+2026-12-04 09:57:16 | INFO | Final source record count: 150
+2026-12-04 09:59:34 | INFO | Top relevance score: 0.7273
+2026-12-04 09:59:34 | INFO | MMR documents retrieved: 5
+2026-12-04 09:59:34 | INFO | Context characters: 4384
+2026-12-04 09:59:34 | INFO | Citation sources: 5
+2026-12-04 09:59:45 | INFO | LLM initialized: groq/openai/gpt-oss-120b
+2026-12-04 09:59:45 | INFO | CrewAI agent created.
+2026-12-04 09:59:46 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 09:59:48 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 09:59:49 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:59:49 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:59:49 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:59:51 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 09:59:51 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 09:59:55 | INFO | Exported 4 spans to Wharf for execution bce0370d-f300-4fe2-9894-838080ebd87d
+2026-12-04 09:59:55 | INFO | Application completed successfully.
+2026-12-04 09:59:55 | INFO | Execution time: 218.69 seconds
+2026-12-04 09:59:55 | INFO | No device provided, using cpu
+2026-12-04 09:59:56 | INFO | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-04 10:07:31 | INFO | Application starting.
+2026-12-04 10:07:31 | INFO | Application directories verified.
+2026-12-04 10:07:57 | INFO | Application starting.
+2026-12-04 10:07:57 | INFO | Application directories verified.
+2026-12-04 10:08:11 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 10:08:11 | INFO | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-04 10:08:12 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 10:08:12 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 10:08:12 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 10:08:12 | INFO | Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-04 10:08:12 | INFO | Embedding dimensions: 384
+2026-12-04 10:08:12 | INFO | ChromaDB connected.
+2026-12-04 10:08:12 | INFO | Database: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\chroma_db
+2026-12-04 10:08:12 | INFO | Collection: web_rag_knowledge
+2026-12-04 10:08:14 | INFO | Website downloaded successfully.
+2026-12-04 10:08:14 | INFO | HTTP status: 200
+2026-12-04 10:08:14 | INFO | Downloaded bytes: 2326188
+2026-12-04 10:08:14 | INFO | Final URL: https://en.wikipedia.org/wiki/Artificial_intelligence
+2026-12-04 10:08:16 | INFO | HTML cleaning completed.
+2026-12-04 10:08:16 | INFO | Markdown conversion completed.
+2026-12-04 10:08:16 | INFO | Markdown characters: 89291
+2026-12-04 10:08:16 | INFO | Markdown sections: 66
+2026-12-04 10:08:16 | INFO | Document chunks: 121
+2026-12-04 10:08:16 | INFO | Prepared documents: 121
+2026-12-04 10:08:17 | INFO | Existing: 150
+2026-12-04 10:08:17 | INFO | New: 69
+2026-12-04 10:08:17 | INFO | Updated: 0
+2026-12-04 10:08:17 | INFO | Stale: 98
+2026-12-04 10:08:20 | INFO | Synchronization completed. Final records: 121
+2026-12-04 10:08:20 | INFO | MMR retriever initialized.
+2026-12-04 10:08:27 | INFO | Groq model initialized: groq/openai/gpt-oss-120b
+2026-12-04 10:08:27 | INFO | CrewAI agent initialized.
+2026-12-04 10:08:27 | INFO | RAG system initialization completed.
+2026-12-04 10:09:25 | INFO | Top relevance score: 0.6638
+2026-12-04 10:09:25 | INFO | Retrieved documents: 5
+2026-12-04 10:09:25 | INFO | Context characters: 4517
+2026-12-04 10:09:25 | INFO | Citation sources: 5
+2026-12-04 10:09:25 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:09:27 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:09:27 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:09:27 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:09:27 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:09:29 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:09:29 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:09:32 | INFO | Exported 4 spans to Wharf for execution d3837135-68e9-43fd-8b54-dfcb51ab9426
+2026-12-04 10:09:32 | WARNING | No valid citations found in answer.
+2026-12-04 10:09:32 | INFO | Question answered in 7.22 seconds.
+2026-12-04 10:10:38 | INFO | Top relevance score: 0.7063
+2026-12-04 10:10:38 | INFO | Retrieved documents: 5
+2026-12-04 10:10:38 | INFO | Context characters: 3636
+2026-12-04 10:10:38 | INFO | Citation sources: 5
+2026-12-04 10:10:38 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:10:43 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:10:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:10:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:10:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:10:44 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:10:44 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:10:47 | INFO | Exported 4 spans to Wharf for execution ef5891d6-2bde-47f9-b4e4-30b539e8786f
+2026-12-04 10:10:47 | INFO | Question answered in 9.50 seconds.
+2026-12-04 10:11:23 | INFO | Top relevance score: 0.5396
+2026-12-04 10:11:23 | INFO | Retrieved documents: 5
+2026-12-04 10:11:23 | INFO | Context characters: 5068
+2026-12-04 10:11:23 | INFO | Citation sources: 5
+2026-12-04 10:11:23 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:11:24 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:11:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:11:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:11:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:11:26 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:11:26 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:11:28 | INFO | Exported 4 spans to Wharf for execution ac90c4e0-f391-40cf-ac0b-09d21558f795
+2026-12-04 10:11:28 | WARNING | No valid citations found in answer.
+2026-12-04 10:11:28 | INFO | Question answered in 5.89 seconds.
+2026-12-04 10:12:22 | INFO | Top relevance score: 0.5551
+2026-12-04 10:12:22 | INFO | Retrieved documents: 5
+2026-12-04 10:12:22 | INFO | Context characters: 5147
+2026-12-04 10:12:22 | INFO | Citation sources: 5
+2026-12-04 10:12:22 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:12:24 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:12:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:12:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:12:24 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:12:26 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:12:26 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:12:29 | INFO | Exported 4 spans to Wharf for execution daddb6a7-fee6-4b5d-bc7f-39cbf164b42f
+2026-12-04 10:12:29 | WARNING | No valid citations found in answer.
+2026-12-04 10:12:29 | INFO | Question answered in 6.97 seconds.
+2026-12-04 10:13:32 | INFO | Top relevance score: 0.5810
+2026-12-04 10:13:32 | INFO | Retrieved documents: 5
+2026-12-04 10:13:32 | INFO | Context characters: 2813
+2026-12-04 10:13:32 | INFO | Citation sources: 5
+2026-12-04 10:13:32 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:13:35 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:13:35 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:13:35 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:13:35 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:13:37 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:13:37 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:13:40 | INFO | Exported 4 spans to Wharf for execution a949cfcf-517d-4e0d-8581-800666b8fac8
+2026-12-04 10:13:40 | INFO | Question answered in 7.71 seconds.
+2026-12-04 10:28:10 | INFO | Application terminated successfully.
+2026-12-04 10:28:10 | INFO | Total execution time: 1212.99 seconds
+2026-12-04 10:28:31 | INFO | Application starting.
+2026-12-04 10:28:31 | INFO | Application directories verified.
+2026-12-04 10:28:44 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-04 10:28:44 | INFO | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-04 10:28:45 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-04 10:28:45 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-04 10:28:46 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-04 10:28:46 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-04 10:28:46 | INFO | Embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-12-04 10:28:46 | INFO | Embedding dimensions: 384
+2026-12-04 10:28:46 | INFO | ChromaDB connected.
+2026-12-04 10:28:46 | INFO | Database: C:\Users\USER\OneDrive\Desktop\Agentic Web_Based RAG Knowledge Assistant\agentic_web_Based rag_ application\chroma_db
+2026-12-04 10:28:46 | INFO | Collection: web_rag_knowledge
+2026-12-04 10:28:48 | INFO | Website downloaded successfully.
+2026-12-04 10:28:48 | INFO | HTTP status: 200
+2026-12-04 10:28:48 | INFO | Downloaded bytes: 2326188
+2026-12-04 10:28:48 | INFO | Final URL: https://en.wikipedia.org/wiki/Artificial_intelligence
+2026-12-04 10:28:50 | INFO | HTML cleaning completed.
+2026-12-04 10:28:50 | INFO | Markdown conversion completed.
+2026-12-04 10:28:50 | INFO | Markdown characters: 89291
+2026-12-04 10:28:50 | INFO | Markdown sections: 66
+2026-12-04 10:28:50 | INFO | Document chunks: 121
+2026-12-04 10:28:50 | INFO | Prepared documents: 121
+2026-12-04 10:28:50 | INFO | Existing: 121
+2026-12-04 10:28:50 | INFO | New: 0
+2026-12-04 10:28:50 | INFO | Updated: 0
+2026-12-04 10:28:50 | INFO | Stale: 0
+2026-12-04 10:28:50 | INFO | Synchronization completed. Final records: 121
+2026-12-04 10:28:50 | INFO | MMR retriever initialized.
+2026-12-04 10:28:57 | INFO | Groq model initialized: groq/openai/gpt-oss-120b
+2026-12-04 10:28:57 | INFO | CrewAI agent initialized.
+2026-12-04 10:28:57 | INFO | RAG system initialization completed.
+2026-12-04 10:29:13 | INFO | Top relevance score: 0.6505
+2026-12-04 10:29:13 | INFO | Retrieved documents: 5
+2026-12-04 10:29:13 | INFO | Context characters: 4752
+2026-12-04 10:29:13 | INFO | Citation sources: 5
+2026-12-04 10:29:14 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:29:16 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:29:16 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:29:16 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:29:16 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:29:18 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:29:18 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:29:21 | INFO | Exported 4 spans to Wharf for execution 9a1b1679-efb7-402f-a493-c6505ac991fa
+2026-12-04 10:29:21 | INFO | Validated citations: 1
+2026-12-04 10:29:21 | INFO | Question answered in 8.15 seconds.
+2026-12-04 10:33:40 | INFO | Top relevance score: 0.6000
+2026-12-04 10:33:40 | INFO | Retrieved documents: 5
+2026-12-04 10:33:40 | INFO | Context characters: 4813
+2026-12-04 10:33:40 | INFO | Citation sources: 5
+2026-12-04 10:33:40 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:33:43 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:33:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:33:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:33:43 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:33:45 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:33:45 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:33:48 | INFO | Exported 4 spans to Wharf for execution 13a67652-cea0-4017-8e9a-e5a331187f07
+2026-12-04 10:33:48 | INFO | Validated citations: 3
+2026-12-04 10:33:48 | INFO | Question answered in 7.80 seconds.
+2026-12-04 10:34:26 | INFO | Top relevance score: 0.6775
+2026-12-04 10:34:27 | INFO | Retrieved documents: 5
+2026-12-04 10:34:27 | INFO | Context characters: 3778
+2026-12-04 10:34:27 | INFO | Citation sources: 5
+2026-12-04 10:34:27 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:34:29 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:34:29 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:34:29 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:34:29 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:34:30 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:34:30 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:34:33 | INFO | Exported 4 spans to Wharf for execution e9cabefc-43f9-456e-b039-7dad4df1f5d4
+2026-12-04 10:34:33 | INFO | Validated citations: 2
+2026-12-04 10:34:33 | INFO | Question answered in 6.76 seconds.
+2026-12-04 10:35:05 | INFO | Top relevance score: 0.7541
+2026-12-04 10:35:05 | INFO | Retrieved documents: 5
+2026-12-04 10:35:05 | INFO | Context characters: 4198
+2026-12-04 10:35:05 | INFO | Citation sources: 5
+2026-12-04 10:35:05 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:35:06 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:35:06 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:35:06 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:35:06 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:35:08 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:35:08 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:35:11 | INFO | Exported 4 spans to Wharf for execution e1dc0926-433c-46fe-82eb-fc223e7bd5c2
+2026-12-04 10:35:11 | INFO | Validated citations: 1
+2026-12-04 10:35:11 | INFO | Question answered in 5.93 seconds.
+2026-12-04 10:36:23 | INFO | Top relevance score: 0.5311
+2026-12-04 10:36:23 | INFO | Retrieved documents: 5
+2026-12-04 10:36:23 | INFO | Context characters: 3658
+2026-12-04 10:36:23 | INFO | Citation sources: 5
+2026-12-04 10:36:23 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:36:25 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:36:25 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:36:25 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:36:25 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:36:27 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:36:27 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:36:30 | INFO | Exported 4 spans to Wharf for execution 39d413dc-b596-4d75-ba03-a5365b4b4f96
+2026-12-04 10:36:30 | INFO | Validated citations: 4
+2026-12-04 10:36:30 | INFO | Question answered in 7.34 seconds.
+2026-12-04 10:37:32 | INFO | Top relevance score: 0.5061
+2026-12-04 10:37:32 | INFO | Retrieved documents: 5
+2026-12-04 10:37:32 | INFO | Context characters: 4940
+2026-12-04 10:37:32 | INFO | Citation sources: 5
+2026-12-04 10:37:32 | INFO | 
+LiteLLM completion() model= openai/gpt-oss-120b; provider = groq
+2026-12-04 10:37:34 | INFO | Wrapper: Completed Call, calling success_handler
+2026-12-04 10:37:34 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:37:34 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:37:34 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:37:36 | INFO | No temporary account was created (CrewAI AMP answered 503)
+2026-12-04 10:37:36 | INFO | Using config path: C:\Users\USER\.config\crewai\settings.json
+2026-12-04 10:37:39 | INFO | Exported 4 spans to Wharf for execution 689d839c-46ae-4d40-8e71-60d4c9fe9537
+2026-12-04 10:37:39 | INFO | Validated citations: 5
+2026-12-04 10:37:39 | INFO | Question answered in 6.60 seconds.
